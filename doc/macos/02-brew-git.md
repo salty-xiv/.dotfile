@@ -66,8 +66,7 @@ brew install fzf powerlevel10k zsh-autosuggestions zsh-history-substring-search 
 
 ```bash
 # font-comic-shanns-mono-nerd-font # font for shanns mono
-# aerospace # i3
-brew install --cask font-comic-shanns-mono-nerd-font nikitabobko/tap/aerospace
+brew install --cask font-comic-shanns-mono-nerd-font
 ```
 
 # Stow

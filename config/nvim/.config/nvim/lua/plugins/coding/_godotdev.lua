@@ -3,4 +3,5 @@ local plug = {
   dependencies = { "nvim-dap", "nvim-dap-ui" },
 }
 
-return plug
+-- return plug
+return {}

@@ -16,7 +16,7 @@ connect to google drive after directly in app
 # brave # browser
 # joplin # notes
 # karabiner-elements # keyboard key editor
-brew install --cask brave-browser joplin karabiner-elements
+brew install --cask brave-browser joplin karabiner-elements vorssaint
 ```
 
 # Music
@@ -52,9 +52,15 @@ brew install --cask discord whatsapp
 brew install --cask steam crossover xiv-on-mac
 ```
 
-# Programming
+# Chatgpt
 
 ```bash
-# godot
-brew install --cask godot
+# chatgpt
+brew install --cask chatgpt
+```
+
+# IVPN
+
+```bash
+https://www.ivpn.net/en/apps-macos/
 ```

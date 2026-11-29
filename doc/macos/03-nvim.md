@@ -12,7 +12,9 @@ brew install nvim
 # prettier # general formatter
 # stylua # lua formatter
 # tree-sitter-cli # tree-sitter cmd
-brew install lua-language-server luacheck luarocks prettier stylua tree-sitter-cli
+# ripgrep # ripgrep for fuzzy finding
+# fd # fd for fuzzy finding
+brew install lua-language-server luacheck luarocks prettier stylua tree-sitter-cli ripgrep fd
 ```
 
 # rust

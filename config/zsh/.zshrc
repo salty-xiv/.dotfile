@@ -90,6 +90,8 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
     # macOS-specific aliases
     ## shell
     alias ll="gls -alF --color=auto --group-directories-first"
+    ## love2d
+    alias love="/Applications/love.app/Contents/MacOS/love"
 else
     # CachyOS / Arch Linux-specific aliases
     alias update="sudo pacman -Syu"
