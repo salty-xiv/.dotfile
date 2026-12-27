@@ -16,7 +16,8 @@ sudo pacman -S discord
 # libreoffice-still # office program
 # obs-studio-browser # streaming program
 # vlc # video player
-sudo pacman -S gimp libreoffice-still obs-studio-browser vlc audacity
+# thunderbird # email
+sudo pacman -S gimp libreoffice-still obs-studio-browser vlc audacity thunderbird
 ```
 
 # util
@@ -39,6 +40,7 @@ uses paru
 paru -S parsec
 paru -S streamcontroller
 paru -S synology-drive
+paru -S joplin-desktop
 ```
 
 # disabled for now

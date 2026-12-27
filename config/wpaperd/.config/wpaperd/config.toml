@@ -1,8 +1,8 @@
 [default]
-duration = "30m"
+duration = "60m"
 mode = "fit"
 sorting = "random"
-queue-size = 500
+queue-size = 5000
 
 [HDMI-A-1]
 path = "/home/salty/Pictures/ffxiv-screenshots"

@@ -15,6 +15,25 @@ mangohud # performance hud
 sudo pacman -S steam gamescope-plus mangohud
 ```
 
+```bash
+lib32-extest # used to fix mouse issue
+paru -S libextest-git
+```
+
+this is needed so rofi
+
+```bash
+mkdir -p ~/.local/bin
+
+cat > ~/.local/bin/steam <<'EOF'
+#!/bin/sh
+export LD_PRELOAD="/usr/lib/libextest.so${LD_PRELOAD:+:$LD_PRELOAD}"
+exec /usr/bin/steam "$@"
+EOF
+
+chmod +x ~/.local/bin/steam
+```
+
 # ffxiv
 
 ```bash
@@ -146,4 +165,12 @@ mod manager for nexus collections
 
 ```bash
 paru -S amethyst-mod-manager                                                                                                                        ✔
+```
+
+# padctl
+
+Used for controllers. for example vader pro 5
+
+```bash
+paru -S padctl-git
 ```

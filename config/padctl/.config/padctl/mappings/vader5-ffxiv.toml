@@ -1,0 +1,60 @@
+# Device: Flydigi Vader 5 Pro
+# Activate: padctl switch vader5-ffxiv
+
+# Anything not listed in [remap] passes through as the normal Xbox control
+# (sticks, stick clicks, D-pad, Start/Select/Home, O).
+# Press LM once to switch to plain Xbox controls, press LM again to switch back.
+
+# Required so LT/RT can be used as remap sources (0-255; how far you pull before the trigger counts as "pressed").
+# Must stay at the top level, outside any [[layer]] block.
+trigger_threshold = 100
+
+[remap]
+# Face buttons
+X = "KEY_Y"
+Y = "KEY_I"
+A = "KEY_O"
+B = "KEY_P"
+
+# Top extras
+C = "KEY_H"
+Z = "KEY_J"
+RM = "KEY_DOT" # period
+
+# Back buttons
+M2 = "KEY_K"
+M1 = "KEY_L"
+M4 = "KEY_N"
+M3 = "KEY_M"
+
+# Shoulders and triggers
+LT = "KEY_LEFTALT"
+RT = "KEY_LEFTCTRL"
+LB = "KEY_LEFTSHIFT"
+RB = "KEY_TAB"
+
+# ---------------------------------------------------------------------------
+# Xbox layer: LM toggles every remapped button back to its controller default.
+# Buttons not listed here keep the base mapping above, so every button
+# remapped above is listed here, set back to itself.
+[[layer]]
+name = "xbox"
+trigger = "LM"
+activation = "toggle"
+
+[layer.remap]
+X = "X"
+Y = "Y"
+A = "A"
+B = "B"
+LB = "LB"
+RB = "RB"
+LT = "LT"
+RT = "RT"
+# M1 = "M1"
+# M2 = "M2"
+# M3 = "M3"
+# M4 = "M4"
+# C = "C"
+# Z = "Z"
+# RM = "RM"
