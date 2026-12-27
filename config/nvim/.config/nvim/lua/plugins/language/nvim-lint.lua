@@ -31,6 +31,16 @@ function plug.config()
     -- ruby = { "rubocop" },
     -- python = { "pylint" },
   }
+  lint.linters.luacheck.args = {
+    "--formatter",
+    "plain",
+    "--codes",
+    "--ranges",
+    "--std",
+    "vim",
+    "love",
+    "-",
+  }
 end
 
 return plug

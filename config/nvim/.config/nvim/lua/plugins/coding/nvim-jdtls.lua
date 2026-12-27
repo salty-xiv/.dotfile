@@ -40,6 +40,10 @@ function plug.config()
           },
           format = {
             enabled = true,
+            settings = {
+              url = vim.fn.stdpath("config") .. "/formatter/java-format.xml",
+              profile = "Java120",
+            },
           },
         },
       },

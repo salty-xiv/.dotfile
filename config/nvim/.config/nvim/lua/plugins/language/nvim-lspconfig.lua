@@ -1,6 +1,7 @@
 local plug = {}
 
 vim.lsp.config("lua_ls", {
+  filetypes = { "lua" },
   on_init = function(client)
     if client.workspace_folders then
       local path = client.workspace_folders[1].name
@@ -31,6 +32,7 @@ vim.lsp.config("lua_ls", {
           vim.env.VIMRUNTIME,
           -- For LSP Settings Type Annotations: https://github.com/neovim/nvim-lspconfig#lsp-settings-type-annotations
           vim.api.nvim_get_runtime_file("lua/lspconfig", false)[1],
+          "${3rd}/love2d/library",
         },
         -- Or pull in all of 'runtimepath'.
         -- NOTE: this is a lot slower and will cause issues when working on
@@ -41,7 +43,12 @@ vim.lsp.config("lua_ls", {
     })
   end,
   settings = {
-    Lua = {},
+    Lua = {
+      diagnostics = {
+        globals = { "love", "vim" },
+        disable = { "lowercase-global" },
+      },
+    },
   },
 })
 vim.lsp.enable("lua_ls")

@@ -37,3 +37,8 @@ brew install jdtls
 https://love2d.org/
 # install app to application
 ```
+
+```bash
+# softlinks the love app to path
+sudo ln -s /Applications/love.app/Contents/MacOS/love /usr/local/bin/love
+```
