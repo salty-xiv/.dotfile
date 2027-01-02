@@ -87,7 +87,7 @@ decorations = "Full"
 #   Background opacity as a floating point number from 0.0 to 1.0. The value 0.0 is completely transparent and 1.0 is
 #   opaque.
 # Default: 1.0
-opacity = 0.96
+opacity = 0.90
 
 # blur = true | false # (works on macOS/KDE Wayland)
 #   Request compositor to blur content behind transparent windows.
@@ -196,6 +196,10 @@ size = 16
 
 # Colors section of "Alacritty - TOML configuration file format"
 # https://github.com/alacritty/alacritty/blob/master/extra/man/alacritty.5.scd#colors
+
+[colors]
+# also make painted backgrounds see-through (neovim, tmux bar)
+transparent_background_colors = true
 
 # Catppuccin Latte
 # https://github.com/catppuccin/alacritty
