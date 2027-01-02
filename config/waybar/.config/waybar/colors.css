@@ -1,3 +1,17 @@
+/* Catppuccin Latte. module colors are 30% tints so dark text is readable */
+@define-color background #eff1f5;
+@define-color foreground #4c4f69;
+@define-color accent #8839ef;
+@define-color comment #ccd0da;
+@define-color cyan #aed4d9;
+@define-color green #bad9b8;
+@define-color orange #f4c7af;
+@define-color pink #eecce8;
+@define-color purple #d0baf3;
+@define-color red #e6adbd;
+@define-color yellow #ead3b4;
+
+/* Dracula
 @define-color background-darker rgba(30, 31, 41, 230);
 @define-color background #282a36;
 @define-color selection #44475a;
@@ -10,3 +24,4 @@
 @define-color purple #bd93f9;
 @define-color red #ff5555;
 @define-color yellow #f1fa8c;
+*/

@@ -64,8 +64,23 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 brew install fzf powerlevel10k zsh-autosuggestions zsh-history-substring-search zsh-syntax-highlighting coreutils
 ```
 
+# Font
+
+Serious Shanns is the main font. same files as cachyos so the alacritty config works on both. it is not on homebrew so copy it from this repo
+
 ```bash
-# font-comic-shanns-mono-nerd-font # font for shanns mono
+# this installs fonts but just for 1 user
+mkdir -p $HOME/Library/Fonts
+cp $HOME/.dotfile/assets/font/SeriousShanns-6.0.0/SeriousShanns/nerdfont/*.otf $HOME/Library/Fonts/
+
+# check. should list regular, bold, italic, bold italic and light
+ls $HOME/Library/Fonts | grep SeriousShannsNerdFontMono
+```
+
+quit alacritty with cmd + q and open it again
+
+```bash
+# font-comic-shanns-mono-nerd-font # backup font. no italic
 brew install --cask font-comic-shanns-mono-nerd-font
 ```
 

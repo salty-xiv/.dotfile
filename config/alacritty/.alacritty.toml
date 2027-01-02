@@ -156,8 +156,8 @@ decorations_theme_variant = "Dark"
 #   macOS: { family = "Menlo", style = "Regular" }
 #   normal = { family = "<string>", style = "<string>" }
 # normal = { family = "Cascadia Code", style = "Regular" } // included on windows 11
-normal = { family = "ComicShannsMono Nerd Font Mono", style = "Regular" }
-# normal = { family = "SeriousShanns Nerd Font Mono", style = "Regular" }
+normal = { family = "SeriousShanns Nerd Font Mono", style = "Regular" }
+# normal = { family = "ComicShannsMono Nerd Font Mono", style = "Regular" }
 
 # bold = { family = "<string>", style = "<string>" }
 #   If the family is not specified, it will fall back to the value specified for the normal font.

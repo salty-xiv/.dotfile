@@ -2,7 +2,7 @@
 /* -- Global rules -- */
 * {
   border: none;
-  font-family: "ComicShannsMono Nerd Font Mono";
+  font-family: "SeriousShanns Nerd Font Mono";
   font-size: 16px;
   min-height: 10px;
   color: @foreground;
@@ -73,37 +73,37 @@ window#waybar.hidden {
 }
 
 #clock {
-  color: @background;
+  color: @foreground;
   background: @green;
 }
 
 #custom-weather {
-  color: @background;
+  color: @foreground;
   background: @cyan;
 }
 
 #cpu {
-  color: @background;
+  color: @foreground;
   background: @purple;
   /* width: 13px; */
 }
 
 #memory {
-  color: @background;
+  color: @foreground;
   background: @red;
 }
 #disk {
-  color: @background;
+  color: @foreground;
   background: @pink;
 }
 
 #custom-nvidia {
-  color: @background;
+  color: @foreground;
   background: @green;
 }
 
 #window {
-  color: @background-darker;
+  color: @foreground;
   background: @comment;
 }
 
@@ -130,8 +130,7 @@ window#waybar.hidden {
 }
 
 #workspaces button.active {
-  color: @foreground;
-  text-shadow: 0 0 4px @foreground;
+  color: @accent;
 }
 
 #workspaces button:hover {
@@ -142,8 +141,8 @@ window#waybar.hidden {
 
 /* Modules right */
 #tray {
-  color: @selection;
-  background: transparent;
+  color: @foreground;
+  background: @background;
   border: solid 1px @foreground;
   border-radius: 10px;
   padding: 0px 5px;
@@ -162,27 +161,27 @@ window#waybar.hidden {
 
 #custom-notification {
   font-family: "NotoSansMono Nerd Font";
-  color: @background;
+  color: @foreground;
   background: @purple;
 }
 
 #idle_inhibitor {
-  color: @background;
+  color: @foreground;
   background: @orange;
 }
 
 #pulseaudio {
-  color: @background;
+  color: @foreground;
   background: @yellow;
 }
 
 #bluetooth {
-  color: @background;
+  color: @foreground;
   background: @cyan;
 }
 
 #network {
-  color: @background;
+  color: @foreground;
   background: @comment;
   padding-right: 13px;
 }
