@@ -20,6 +20,12 @@ sudo pacman -S discord
 sudo pacman -S gimp libreoffice-still obs-studio-browser vlc audacity thunderbird
 ```
 
+```bash
+# notion # text productivity software
+# flatpak --user install --from https://app.linux-packages.notion.com/notion.flatpakref
+paru -S notion-app-electron-bin
+```
+
 # util
 
 ```bash
