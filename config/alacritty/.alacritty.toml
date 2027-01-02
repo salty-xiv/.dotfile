@@ -193,6 +193,181 @@ size = 16
 # ********************
 # * colors
 # ********************
+
+# Colors section of "Alacritty - TOML configuration file format"
+# https://github.com/alacritty/alacritty/blob/master/extra/man/alacritty.5.scd#colors
+
+# Catppuccin Latte
+# https://github.com/catppuccin/alacritty
+[colors.primary]
+background = "#eff1f5"
+foreground = "#4c4f69"
+dim_foreground = "#8c8fa1"
+bright_foreground = "#4c4f69"
+
+[colors.cursor]
+text = "#eff1f5"
+cursor = "#dc8a78"
+
+[colors.vi_mode_cursor]
+text = "#eff1f5"
+cursor = "#7287fd"
+
+[colors.search.matches]
+foreground = "#eff1f5"
+background = "#6c6f85"
+
+[colors.search.focused_match]
+foreground = "#eff1f5"
+background = "#40a02b"
+
+[colors.footer_bar]
+foreground = "#eff1f5"
+background = "#6c6f85"
+
+[colors.hints.start]
+foreground = "#eff1f5"
+background = "#df8e1d"
+
+[colors.hints.end]
+foreground = "#eff1f5"
+background = "#6c6f85"
+
+[colors.selection]
+text = "#eff1f5"
+background = "#dc8a78"
+
+[colors.normal]
+black = "#5c5f77"
+red = "#d20f39"
+green = "#40a02b"
+yellow = "#df8e1d"
+blue = "#1e66f5"
+magenta = "#ea76cb"
+cyan = "#179299"
+white = "#acb0be"
+
+[colors.bright]
+black = "#6c6f85"
+red = "#de293e"
+green = "#49af3d"
+yellow = "#eea02d"
+blue = "#456eff"
+magenta = "#fe85d8"
+cyan = "#2d9fa8"
+white = "#bcc0cc"
+
+[[colors.indexed_colors]]
+index = 16
+color = "#fe640b"
+
+[[colors.indexed_colors]]
+index = 17
+color = "#dc8a78"
+
+# Dracula Alucard
+# [colors.primary]
+# background = "#FFFBEB"
+# foreground = "#1F1F1F"
+#
+# [colors.selection]
+# background = "#CFCFDE"
+# text = "#1F1F1F"
+#
+# [colors.normal]
+# black = "#FFFBEB"
+# red = "#CB3A2A"
+# green = "#14710A"
+# yellow = "#846E15"
+# blue = "#644AC9"
+# magenta = "#A3144D"
+# cyan = "#036A96"
+# white = "#1F1F1F"
+#
+# [colors.bright]
+# black = "#6C664B"
+# red = "#D74C3D"
+# green = "#198D0C"
+# yellow = "#9E841A"
+# blue = "#7862D0"
+# magenta = "#BF185A"
+# cyan = "#047FB4"
+# white = "#2C2B31"
+
+# Pine Rose Dawn
+# [colors.primary]
+# foreground = "#575279"
+# background = "#faf4ed"
+# dim_foreground = "#797593"
+# bright_foreground = "#575279"
+#
+# [colors.cursor]
+# text = "#575279"
+# cursor = "#cecacd"
+#
+# [colors.vi_mode_cursor]
+# text = "#575279"
+# cursor = "#cecacd"
+#
+# [colors.search.matches]
+# foreground = "#797593"
+# background = "#f2e9e1"
+#
+# [colors.search.focused_match]
+# foreground = "#faf4ed"
+# background = "#d7827e"
+#
+# [colors.hints.start]
+# foreground = "#797593"
+# background = "#fffaf3"
+#
+# [colors.hints.end]
+# foreground = "#9893a5"
+# background = "#fffaf3"
+#
+# [colors.line_indicator]
+# foreground = "None"
+# background = "None"
+#
+# [colors.footer_bar]
+# foreground = "#575279"
+# background = "#fffaf3"
+#
+# [colors.selection]
+# text = "#575279"
+# background = "#dfdad9"
+#
+# [colors.normal]
+# black = "#f2e9e1"
+# red = "#b4637a"
+# green = "#286983"
+# yellow = "#ea9d34"
+# blue = "#56949f"
+# magenta = "#907aa9"
+# cyan = "#d7827e"
+# white = "#575279"
+#
+# [colors.bright]
+# black = "#9893a5"
+# red = "#b4637a"
+# green = "#286983"
+# yellow = "#ea9d34"
+# blue = "#56949f"
+# magenta = "#907aa9"
+# cyan = "#d7827e"
+# white = "#575279"
+#
+# [colors.dim]
+# black = "#9893a5"
+# red = "#b4637a"
+# green = "#286983"
+# yellow = "#ea9d34"
+# blue = "#56949f"
+# magenta = "#907aa9"
+# cyan = "#d7827e"
+# white = "#575279"
+
+
 # Dracula theme for Alacritty
 # https://draculatheme.com/alacritty
 #
@@ -201,62 +376,62 @@ size = 16
 #
 # Instructions
 # https://github.com/alacritty/alacritty/blob/master/extra/man/alacritty.5.scd
-[colors.primary]
-background = "#282a36"
-bright_foreground = "#ffffff"
-foreground = "#f8f8f2"
-
-[colors.cursor]
-cursor = "#f8f8f2"
-text = "#282a36"
-
-[colors.vi_mode_cursor]
-cursor = "CellForeground"
-text = "CellBackground"
-
-[colors.selection]
-background = "#44475a"
-text = "CellForeground"
-
-[colors.normal]
-black = "#21222c"
-blue = "#bd93f9"
-cyan = "#8be9fd"
-green = "#50fa7b"
-magenta = "#ff79c6"
-red = "#ff5555"
-white = "#f8f8f2"
-yellow = "#f1fa8c"
-
-[colors.bright]
-black = "#6272a4"
-blue = "#d6acff"
-cyan = "#a4ffff"
-green = "#69ff94"
-magenta = "#ff92df"
-red = "#ff6e6e"
-white = "#ffffff"
-yellow = "#ffffa5"
-
-[colors.search.matches]
-background = "#50fa7b"
-foreground = "#44475a"
-
-[colors.search.focused_match]
-background = "#ffb86c"
-foreground = "#44475a"
-
-[colors.footer_bar]
-background = "#282a36"
-foreground = "#f8f8f2"
-
-[colors.hints.start]
-background = "#f1fa8c"
-foreground = "#282a36"
-
-[colors.hints.end]
-background = "#282a36"
-foreground = "#f1fa8c"
+# [colors.primary]
+# background = "#282a36"
+# bright_foreground = "#ffffff"
+# foreground = "#f8f8f2"
+#
+# [colors.cursor]
+# cursor = "#f8f8f2"
+# text = "#282a36"
+#
+# [colors.vi_mode_cursor]
+# cursor = "CellForeground"
+# text = "CellBackground"
+#
+# [colors.selection]
+# background = "#44475a"
+# text = "CellForeground"
+#
+# [colors.normal]
+# black = "#21222c"
+# blue = "#bd93f9"
+# cyan = "#8be9fd"
+# green = "#50fa7b"
+# magenta = "#ff79c6"
+# red = "#ff5555"
+# white = "#f8f8f2"
+# yellow = "#f1fa8c"
+#
+# [colors.bright]
+# black = "#6272a4"
+# blue = "#d6acff"
+# cyan = "#a4ffff"
+# green = "#69ff94"
+# magenta = "#ff92df"
+# red = "#ff6e6e"
+# white = "#ffffff"
+# yellow = "#ffffa5"
+#
+# [colors.search.matches]
+# background = "#50fa7b"
+# foreground = "#44475a"
+#
+# [colors.search.focused_match]
+# background = "#ffb86c"
+# foreground = "#44475a"
+#
+# [colors.footer_bar]
+# background = "#282a36"
+# foreground = "#f8f8f2"
+#
+# [colors.hints.start]
+# background = "#f1fa8c"
+# foreground = "#282a36"
+#
+# [colors.hints.end]
+# background = "#282a36"
+# foreground = "#f1fa8c"
 
 # ********************
 # * bell

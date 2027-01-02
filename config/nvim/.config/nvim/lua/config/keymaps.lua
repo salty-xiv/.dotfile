@@ -11,7 +11,7 @@ map("n", "<leader>fw", "<cmd>w<cr>", "Write")
 map("n", "<leader>fa", "<cmd>wa<cr>", "Write all")
 map("n", "<leader>qq", "<cmd>q<cr>", "Quit")
 map("n", "<leader>qa", "<cmd>qa!<cr>", "Quit all")
-map("n", "<leader>dw", "<cmd>close<cr>", "Window")
+map("n", "<leader>wc", "<cmd>close<cr>", "Close window")
 
 -- while highlighted use J and K to move selected lines
 map("v", "J", ":m '>+1<CR>gv=gv", "Move line up")
@@ -78,6 +78,6 @@ map("n", "<leader>mf", vim.lsp.buf.format, "Format")
 
 -- quick fix -- IDR what this does
 map("n", "<C-n>", "<cmd>cnext<CR>zz")
-map("n", "<C-m>", "<cmd>cprev<CR>zz")
+map("n", "<C-p>", "<cmd>cprev<CR>zz")
 map("n", "<leader>k", "<cmd>lnext<CR>zz")
 map("n", "<leader>j", "<cmd>lprev<CR>zz")

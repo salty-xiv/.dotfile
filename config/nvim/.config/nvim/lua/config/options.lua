@@ -73,7 +73,15 @@ autocmd("TextYankPost", {
   end,
 })
 
-autocmd({ "BufWritePre" }, { group = Personal, pattern = "*", command = [[%s/\s\+$//e]] })
+autocmd("BufWritePre", {
+  group = PersonalGroup,
+  pattern = "*",
+  callback = function()
+    local view = vim.fn.winsaveview()
+    vim.cmd([[keeppatterns %s/\s\+$//e]])
+    vim.fn.winrestview(view)
+  end,
+})
 
 -- Set other options
 local colorscheme = require("helpers.colorscheme")

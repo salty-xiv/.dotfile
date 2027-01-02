@@ -4,7 +4,7 @@
 # setup basic folders
 mkdir -p $HOME/.local/bin
 mkdir -p $HOME/.config
-mkdir -p $HOME/project
+mkdir -p $HOME/projects
 ```
 
 GNU stow is used to push the dotfiles out to their respective locations in the home dir
@@ -17,7 +17,7 @@ sudo pacman -S stow
 run the stow command to push all files
 
 ```bash
-./$HOME/.dotfile/config/cachyos-stow.sh
+$HOME/.dotfile/config/cachyos-stow.sh
 ```
 
 ## misc stow commands
@@ -38,9 +38,9 @@ mv $HOME/workspace /mnt/storage
 ln -s /mnt/storage/workspace $HOME/
 ```
 
-## project
+## projects
 
 ```bash
-mv $HOME/project /mnt/storage
-ln -s /mnt/storage/project $HOME/
+mv $HOME/projects /mnt/storage
+ln -s /mnt/storage/projects $HOME/
 ```

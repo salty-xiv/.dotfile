@@ -30,7 +30,10 @@ rcloneremote_path="$(dirname "$rcloneremote_file")"
 local_path="$(dirname "$local_file")"
 local_filename="$(basename "$local_file")"
 
-rclone copy --progress "$rcloneremote:$rcloneremote_file" "$tempdir"
+if ! rclone copy --progress "$rcloneremote:$rcloneremote_file" "$tempdir"; then
+  echo >&2 "Download from $rcloneremote failed, nothing was changed"
+  exit 1
+fi
 if [[ $local_backup == "true" ]]; then
   backup_file="$local_filename."$(date "+%Y%m%d%H%M%S")
   cp "$local_file" "$local_path/$backup_file"
@@ -53,5 +56,8 @@ fi
 # If the database is open in keepassxc, it may write back to it, sleep a bit
 sleep 3
 # Now update remote with the merged local db
-rclone copy --progress "$local_file" "$rcloneremote:$rcloneremote_path/"
+if ! rclone copy --progress "$local_file" "$rcloneremote:$rcloneremote_path/"; then
+  echo >&2 "Upload failed: the local database is merged, but the remote is NOT updated"
+  exit 1
+fi
 echo "Done"

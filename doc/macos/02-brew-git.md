@@ -78,9 +78,9 @@ brew install stow
 ```bash
 mkdir -p $HOME/.local/bin
 mkdir -p $HOME/.config
-mkdir -p $HOME/project
+mkdir -p $HOME/projects
 ```
 
 ```bash
-sudo $HOME/.dotfile/config/macos-stow.sh
+$HOME/.dotfile/config/macos-stow.sh
 ```

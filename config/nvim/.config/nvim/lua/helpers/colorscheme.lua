@@ -16,7 +16,8 @@ local function get_if_available(name, opts)
 end
 
 -- Uncomment the colorscheme to use
-local colorscheme = get_if_available("dracula")
+local colorscheme = get_if_available("catppuccin-latte")
+-- local colorscheme = get_if_available("dracula")
 -- local colorscheme = get_if_available("rose-pine")
 
 return colorscheme

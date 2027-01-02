@@ -32,13 +32,14 @@ function plug.config()
     -- python = { "pylint" },
   }
   lint.linters.luacheck.args = {
+    "--read-globals",
+    "vim",
     "--formatter",
     "plain",
     "--codes",
     "--ranges",
     "--std",
-    "vim",
-    "love",
+    "luajit+love",
     "-",
   }
 end

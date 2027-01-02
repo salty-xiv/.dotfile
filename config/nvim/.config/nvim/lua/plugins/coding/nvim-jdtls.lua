@@ -1,7 +1,7 @@
 local plug = {
   "mfussenegger/nvim-jdtls",
   ft = "java",
-  dependencies = { "saghen/blink.cmp" },
+  dependencies = { "saghen/blink.cmp", "mfussenegger/nvim-dap" },
 }
 
 function plug.config()
@@ -29,6 +29,9 @@ function plug.config()
     jdtls.start_or_attach({
       cmd = { "jdtls", "-data", workspace },
       root_dir = root,
+      init_options = {
+        bundles = vim.fn.glob(vim.fn.expand("~/.local/share/dap/java-debug/*.jar"), true, true),
+      },
       capabilities = require("blink.cmp").get_lsp_capabilities(),
       settings = {
         java = {

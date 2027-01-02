@@ -4,9 +4,15 @@ local plug = {
 }
 
 function plug.config()
-  require("lazydev").setup({
-    library = { "nvim-dap-ui" },
-  })
+  local dap, dapui = require("dap"), require("dapui")
+  dapui.setup()
+  dap.listeners.before.attach.dapui_config = function()
+    dapui.open()
+  end
+  dap.listeners.before.launch.dapui_config = function()
+    dapui.open()
+  end
+  require("helpers.keys").dap_map("n", "<leader>bv", dapui.toggle, "Debug: toggle UI")
 end
 
 return plug
