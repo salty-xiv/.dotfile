@@ -13,6 +13,9 @@
 # * general
 # ********************
 [general]
+# macos.toml only exists on macos. it is skipped on cachyos
+import = ["~/.config/alacritty/macos.toml"]
+
 # import = ["<string>",]
 #   Import additional configuration files.
 #   Imports are loaded in order, skipping all missing files, with the importing file being loaded last. If a field is
